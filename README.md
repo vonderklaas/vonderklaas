@@ -1,3 +1,5 @@
-Staff Software Engineer architecting and scaling AI products for US / EU startups. Have a million-dollar idea? Hire me.
+Architecting and scaling products for US and EU startups.
+Got a million-dollar idea?
+Let's talk.
 
 ![Total Views](https://komarev.com/ghpvc/?username=garbalau-github&color=blue)
